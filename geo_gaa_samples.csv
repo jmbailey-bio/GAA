@@ -1,0 +1,90 @@
+gse,gsm,sample_title,patient_id,tissue,baseline_age_months,diagnosis,treatment,timepoint,clinical_response,included_in_primary,audit_note
+GSE38680,GSM947461,Biceps_Control_1,C.b.1,Biceps muscle,14.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947462,Biceps_Control_2,C.b.2,Biceps muscle,23.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947463,Biceps_Control_3,C.b.3,Biceps muscle,25.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947464,Biceps_Control_4,C.b.4,Biceps muscle,2.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947465,Biceps_Control_5,C.b.5,Biceps muscle,24.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947466,Biceps_Control_6,C.b.6,Biceps muscle,24.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947467,Biceps_Control_7,C.b.7,Biceps muscle,27.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947468,Biceps_Control_8,C.b.8,Biceps muscle,21.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947469,Biceps_Control_9,C.b.9,Biceps muscle,35.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947470,Biceps_Control_10,C.b.10.MELAS,Biceps muscle,33.0,Control,None,--,--,yes,MELAS non-Pompe disease control; sensitivity contrast excludes C.b.10.MELAS
+GSE38680,GSM947471,Biceps_Pompe_1,P.b.1,Biceps muscle,7.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947472,Biceps_Pompe_2,P.b.2,Biceps muscle,4.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947473,Biceps_Pompe_3,P.b.3,Biceps muscle,7.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947474,Biceps_Pompe_4,P.b.4,Biceps muscle,10.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947475,Biceps_Pompe_5,P.b.5,Biceps muscle,4.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947476,Biceps_Pompe_6,P.b.6,Biceps muscle,4.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947477,Biceps_Pompe_7,P.b.7,Biceps muscle,7.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947478,Biceps_Pompe_8,P.b.8,Biceps muscle,17.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947479,Biceps_Pompe_9,P.b.9,Biceps muscle,1.0,Pompe,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947480,Quadriceps_Control_1,C.q.1,Quadriceps muscle,60.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947481,Quadriceps_Control_2,C.q.2,Quadriceps muscle,6.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947482,Quadriceps_Control_3,C.q.3,Quadriceps muscle,108.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947483,Quadriceps_Control_4,C.q.4,Quadriceps muscle,8.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947484,Quadriceps_Control_5,C.q.5,Quadriceps muscle,6.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947485,Quadriceps_Control_6,C.q.6,Quadriceps muscle,5.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947486,Quadriceps_Control_7,C.q.7,Quadriceps muscle,6.0,Control,None,--,--,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947487,Quadriceps_Pompe_1_00wks,P.q.1,Quadriceps muscle,5.0,Pompe,rhGAA,00 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947488,Quadriceps_Pompe_1_12wks,P.q.1,Quadriceps muscle,5.0,Pompe,rhGAA,12 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947489,Quadriceps_Pompe_1_52wks,P.q.1,Quadriceps muscle,5.0,Pompe,rhGAA,52 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947490,Quadriceps_Pompe_2_00wks,P.q.2,Quadriceps muscle,7.0,Pompe,rhGAA,00 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947491,Quadriceps_Pompe_2_12wks,P.q.2,Quadriceps muscle,7.0,Pompe,rhGAA,12 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947492,Quadriceps_Pompe_2_52wks,P.q.2,Quadriceps muscle,7.0,Pompe,rhGAA,52 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947493,Quadriceps_Pompe_3_00wks,P.q.3,Quadriceps muscle,5.7,Pompe,rhGAA,00 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947494,Quadriceps_Pompe_3_12wks,P.q.3,Quadriceps muscle,5.7,Pompe,rhGAA,12 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947495,Quadriceps_Pompe_3_52wks,P.q.3,Quadriceps muscle,5.7,Pompe,rhGAA,52 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947496,Quadriceps_Pompe_4_00wks,P.q.4,Quadriceps muscle,5.9,Pompe,rhGAA,00 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947497,Quadriceps_Pompe_4_12wks,P.q.4,Quadriceps muscle,5.9,Pompe,rhGAA,12 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947498,Quadriceps_Pompe_4_52wks,P.q.4,Quadriceps muscle,5.9,Pompe,rhGAA,52 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947499,Quadriceps_Pompe_5_00wks,P.q.5,Quadriceps muscle,6.9,Pompe,rhGAA,00 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947500,Quadriceps_Pompe_5_12wks,P.q.5,Quadriceps muscle,6.9,Pompe,rhGAA,12 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947501,Quadriceps_Pompe_5_52wks,P.q.5,Quadriceps muscle,6.9,Pompe,rhGAA,52 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947502,Quadriceps_Pompe_6_00wks,P.q.6,Quadriceps muscle,4.3,Pompe,rhGAA,00 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947503,Quadriceps_Pompe_6_12wks,P.q.6,Quadriceps muscle,4.3,Pompe,rhGAA,12 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947504,Quadriceps_Pompe_6_52wks,P.q.6,Quadriceps muscle,4.3,Pompe,rhGAA,52 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947505,Quadriceps_Pompe_7_00wks,P.q.7,Quadriceps muscle,5.3,Pompe,rhGAA,00 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947506,Quadriceps_Pompe_7_12wks,P.q.7,Quadriceps muscle,5.3,Pompe,rhGAA,12 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947507,Quadriceps_Pompe_7_52wks,P.q.7,Quadriceps muscle,5.3,Pompe,rhGAA,52 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947508,Quadriceps_Pompe_8_00wks,P.q.8,Quadriceps muscle,6.4,Pompe,rhGAA,00 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947509,Quadriceps_Pompe_8_12wks,P.q.8,Quadriceps muscle,6.4,Pompe,rhGAA,12 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947510,Quadriceps_Pompe_8_52wks,P.q.8,Quadriceps muscle,6.4,Pompe,rhGAA,52 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947511,Quadriceps_Pompe_9_00wks,P.q.9,Quadriceps muscle,1.2,Pompe,rhGAA,00 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947512,Quadriceps_Pompe_9_12wks,P.q.9,Quadriceps muscle,1.2,Pompe,rhGAA,12 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947513,Quadriceps_Pompe_9_52wks,P.q.9,Quadriceps muscle,1.2,Pompe,rhGAA,52 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947514,Quadriceps_Pompe_10_00wks,P.q.10,Quadriceps muscle,6.9,Pompe,rhGAA,00 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947515,Quadriceps_Pompe_10_12wks,P.q.10,Quadriceps muscle,6.9,Pompe,rhGAA,12 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947516,Quadriceps_Pompe_10_52wks,P.q.10,Quadriceps muscle,6.9,Pompe,rhGAA,52 Weeks,Positive Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947517,Quadriceps_Pompe_11_00wks,P.q.11,Quadriceps muscle,2.1,Pompe,rhGAA,00 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE38680,GSM947518,Quadriceps_Pompe_11_12wks,P.q.11,Quadriceps muscle,2.1,Pompe,rhGAA,12 Weeks,Poor Clinical Outcome,yes,Human infant skeletal muscle biopsy
+GSE159062,GSM4818509,Healthy-s110-1,s110,3D engineered skeletal muscle,,Healthy,none,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818510,Healthy-s111-2,s111,3D engineered skeletal muscle,,Healthy,none,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818511,Healthy-s115-3,s115,3D engineered skeletal muscle,,Healthy,none,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818512,Healthy-s116-4,s116,3D engineered skeletal muscle,,Healthy,none,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818513,Infantile Pompe-untreated - A,IOPD_A,3D engineered skeletal muscle,,Pompe,none,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818514,Infantile Pompe-untreated - B,IOPD_B,3D engineered skeletal muscle,,Pompe,none,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818515,Infantile Pompe-untreated - C,IOPD_C,3D engineered skeletal muscle,,Pompe,none,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818516,Infantile Pompe-rhGAA treated - A,IOPD_A,3D engineered skeletal muscle,,Pompe,rhGAA 2ug/mL,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818517,Infantile Pompe-rhGAA treated - B,IOPD_B,3D engineered skeletal muscle,,Pompe,rhGAA 2ug/mL,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE159062,GSM4818518,Infantile Pompe-rhGAA treated - C,IOPD_C,3D engineered skeletal muscle,,Pompe,rhGAA 2ug/mL,2 weeks 3D,,yes,Deposited DESeq2-normalized counts log2(x+1) transformed; donors A/B/C paired for rhGAA contrast
+GSE155637,GSM4709259,CTR01Fib,LOPD_c.-32-13T>G_line,Immortalized Pompe fibroblasts,,Pompe (c.-32-13T>G),DMSO 0.1%,treatment,,yes,Raw integer counts normalized via exact DESeq2 median-of-ratios size factors; single cell line technical/biological replicates
+GSE155637,GSM4709260,CTR02Fib,LOPD_c.-32-13T>G_line,Immortalized Pompe fibroblasts,,Pompe (c.-32-13T>G),DMSO 0.1%,treatment,,yes,Raw integer counts normalized via exact DESeq2 median-of-ratios size factors; single cell line technical/biological replicates
+GSE155637,GSM4709261,CTR03Fib,LOPD_c.-32-13T>G_line,Immortalized Pompe fibroblasts,,Pompe (c.-32-13T>G),DMSO 0.1%,treatment,,yes,Raw integer counts normalized via exact DESeq2 median-of-ratios size factors; single cell line technical/biological replicates
+GSE155637,GSM4709262,DFX04,LOPD_c.-32-13T>G_line,Immortalized Pompe fibroblasts,,Pompe (c.-32-13T>G),Deferoxamine 10 uM,treatment,,yes,Raw integer counts normalized via exact DESeq2 median-of-ratios size factors; single cell line technical/biological replicates
+GSE155637,GSM4709263,DFX05,LOPD_c.-32-13T>G_line,Immortalized Pompe fibroblasts,,Pompe (c.-32-13T>G),Deferoxamine 10 uM,treatment,,yes,Raw integer counts normalized via exact DESeq2 median-of-ratios size factors; single cell line technical/biological replicates
+GSE155637,GSM4709264,DFX06,LOPD_c.-32-13T>G_line,Immortalized Pompe fibroblasts,,Pompe (c.-32-13T>G),Deferoxamine 10 uM,treatment,,yes,Raw integer counts normalized via exact DESeq2 median-of-ratios size factors; single cell line technical/biological replicates
+GSE316968,GSM9463221,"GAA-CH, BSA, rep1",GAA-CH_fibroblast,Pompe skin fibroblasts,,Pompe,BSA control,24h,,sensitivity_only,GAA_bsa_1; near-identical to GAA_bsa_2
+GSE316968,GSM9463222,"GAA-CH, BSA, rep2",GAA-CH_fibroblast,Pompe skin fibroblasts,,Pompe,BSA control,24h,,sensitivity_only,"GEO labels this GSM GAA_bsa_2; sensitivity analysis substitutes GAA_bsa_3, whose GSM identity remains open"
+GSE316968,GSM9463223,"GAA-CH, BSA-Palmitate, rep1",GAA-CH_fibroblast,Pompe skin fibroblasts,,Pompe,BSA-Palmitate 200 uM,24h,,sensitivity_only,Single-patient Pompe skin fibroblast replicate
+GSE316968,GSM9463224,"GAA-CH, BSA-Palmitate, rep2",GAA-CH_fibroblast,Pompe skin fibroblasts,,Pompe,BSA-Palmitate 200 uM,24h,,sensitivity_only,Single-patient Pompe skin fibroblast replicate
+GSE316968,GSM9463225,"GAA-CH, BSA-Palmitate, rep3",GAA-CH_fibroblast,Pompe skin fibroblasts,,Pompe,BSA-Palmitate 200 uM,24h,,sensitivity_only,Single-patient Pompe skin fibroblast replicate
+GSE181180,GSM5492110,HPS0175_rep1,HPS0175,Undifferentiated iPSC/ESC,,Pompe disease (iPSC),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492111,HPS0175_rep2,HPS0175,Undifferentiated iPSC/ESC,,Pompe disease (iPSC),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492126,HPS0003_rep1,HPS0003,Undifferentiated iPSC/ESC,,Healthy control (iPSC RIKEN 1A),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492127,HPS0003_rep2,HPS0003,Undifferentiated iPSC/ESC,,Healthy control (iPSC RIKEN 1A),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492128,HPS0009_rep1,HPS0009,Undifferentiated iPSC/ESC,,Healthy control (iPSC RIKEN 2A),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492129,HPS0009_rep2,HPS0009,Undifferentiated iPSC/ESC,,Healthy control (iPSC RIKEN 2A),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492130,HES0001_rep1,HES0001,Undifferentiated iPSC/ESC,,Healthy control (ESC KhES-1),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492131,HES0001_rep2,HES0001,Undifferentiated iPSC/ESC,,Healthy control (ESC KhES-1),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492132,HES0003_rep1,HES0003,Undifferentiated iPSC/ESC,,Healthy control (ESC KhES-3),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.
+GSE181180,GSM5492133,HES0003_rep2,HES0003,Undifferentiated iPSC/ESC,,Healthy control (ESC KhES-3),untreated,baseline,,no_excluded_n1_donor,Excluded from inferential DE after GSM metadata audit: only 1 Pompe donor (HPS0175 x2 technical replicates) out of 46 samples; avoids donor pseudo-replication.

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-5ea3eae272a4",
+  "issued_at_utc": "2026-12-08T01:08:54Z",
+  "topic_id": "GAA",
+  "project": "frontier-raredisease-genomics",
+  "workspace": "2026-12-07-raredisease-gaa",
+  "pdf_filename": "GAA_Translational_Pharmacology_Preprint.pdf",
+  "pdf_sha256": "ee4126ce28283af9898a8c719b8bf221022bd6a62230b0c4337543478701bb7e",
+  "pdf_bytes": 2866287,
+  "preproof_lint_passed": true,
+  "rigor_score": 100,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "codex/gpt-6.2-astra:xhigh",
+    "proof2_visual_pdf": "codex/gpt-6.2-sol:xhigh",
+    "proof3_reviewer2_pi": "codex/gpt-6.2-astra:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "claudeagent",
+      "codex"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-raredisease-gaa\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (8 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"gitignore_hygiene"
+}
