@@ -1,5 +1,7 @@
 # Pompe Disease (`GAA`): Functional Genomics, C-Branched Iminosugar SASA, and +1 Selectivity-Shelf Vector Design
 
+Passed internal AI review (2026-12-08).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24959713.svg)](https://doi.org/10.5281/zenodo.24959713) [![Verified Reproducible](https://github.com/jmbailey-bio/GAA/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/GAA/actions/workflows/verify.yml)
 
 **Author:** Jacob M. Bailey (`Independent Researcher`, [ORCID 0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
